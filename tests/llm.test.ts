@@ -18,7 +18,7 @@ function 설정(덮어쓰기: Partial<Settings> = {}): Settings {
     anthropic_api_key: null,
     openai_api_key: '오픈키',
     gemini_model: 'gemini-3.5-flash-lite',
-    anthropic_model: 'claude-sonnet-5',
+    anthropic_model: 'claude-sonnet-5-6',
     openai_model: 'gpt-5-nano',
     gemini_effort: 'medium',
     anthropic_effort: 'medium',

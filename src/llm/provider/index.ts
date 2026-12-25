@@ -267,7 +267,7 @@ async function callAnthropic(
     max_tokens: ANTHROPIC_MAX_TOKENS,
     system: 실제_system,
     messages: [{ role: 'user', content: user }],
-    // Sonnet 5 는 budget_tokens 방식을 받지 않는다. effort 로 추론 강도를 준다.
+    // Sonnet 5.6 은 budget_tokens 방식을 받지 않는다. effort 로 추론 강도를 준다.
     output_config: { effort: settings.anthropic_effort },
   } as never)
 

@@ -166,7 +166,7 @@ export function loadSettings(overrides: Partial<Settings> = {}): Settings {
     //    flash 는 하루 20호출이라 세션 하나(약 32호출)도 못 끝내고,
     //    골든셋을 flash-lite 로 재 왔으므로 **재는 모델과 돌리는 모델이 같아진다.**
     gemini_model: 글자('GQ_GEMINI_MODEL', 'gemini-3.5-flash-lite'),
-    anthropic_model: 글자('GQ_ANTHROPIC_MODEL', 'claude-sonnet-5'),
+    anthropic_model: 글자('GQ_ANTHROPIC_MODEL', 'claude-sonnet-5-6'),
     openai_model: 글자('GQ_OPENAI_MODEL', 'gpt-5-nano'),
 
     gemini_effort: 글자('GQ_GEMINI_EFFORT', 'medium'),
